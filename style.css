@@ -1,9 +1,13 @@
 @charset "utf-8";
 body{
 	background-color: black;
+	text-align: center;
 }
 h1 {
 	color: lightblue;
+	letter-spacing: 5px;
+	word-spacing: 8px;
+	text-shadow: 3px 4px 5px #7D7DFF;
 	text-decoration-line: underline;
 	text-decoration-style: double; 
 }
