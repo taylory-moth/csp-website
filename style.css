@@ -11,3 +11,13 @@ h1 {
 	text-decoration-line: underline;
 	text-decoration-style: double; 
 }
+h2 {
+	color: #838eff;
+	letter-spacing: 2px;
+	word-spacing: 6px;
+}
+h3 {
+	color: #b398ff;
+	letter-spacing: 1px;
+	word-spacing: 3px;
+}
